@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Krantiveers Electronics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Krantiveers Electronics</h1>
+    <input type="text" id="search" placeholder="Search products..." onkeyup="filterProducts()">
+  </header>
+
+  <main id="products">
+    <!-- Products will be generated here -->
+  </main>
+
+  <section id="bill">
+    <h2>Bill</h2>
+    <p id="bill-date"></p>
+    <p><strong>Address:</strong> 123 MG Road, Bengaluru, India</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody id="bill-body"></tbody>
+    </table>
+    <p id="grand-total"><strong>Grand Total: ₹0</strong></p>
+    <button onclick="printBill()">Print Bill</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
